@@ -1,5 +1,5 @@
 # ColoMARK — Introduction to Machine Learning
-
+**Introduction to Machine Learning — ColoMARK MSCA Doctoral Network, T9.2 Workshop, 6 Nov 2026, Maryam Abbasi**
 Materials for the 2.5-hour hands-on ML session, part of the **Workshop on
 Machine Learning methods**, SBBS, University College
 Dublin, 6 November 2026.
